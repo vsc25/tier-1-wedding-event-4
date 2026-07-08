@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /backend/
+Disallow: /assets/images/
+
+Sitemap: https://royalheritagebanquets.com/sitemap.xml
